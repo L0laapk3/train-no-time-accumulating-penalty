@@ -1,0 +1,8 @@
+{
+  "name": "train-no-time-accumulating-penalty",
+  "version": "1.0.2",
+  "title": "Train Pathfinding: Remove Time Accumulating Penalty",
+  "author": "L0laapk3",
+  "factorio_version": "2.1",
+  "description": "Removes the time-accumulating penalty for train pathfinding."
+}
